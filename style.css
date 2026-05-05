@@ -1,0 +1,110 @@
+*,
+html {
+    padding: 0;
+    margin: 0;
+}
+
+
+.navbar {
+   list-style-type: none;
+   background-color: cyan;
+   color: white;
+    font-size: 40px;
+}
+
+.uln1:hover {
+    background-color: white;
+    transition: 0.5s ease-in-out
+}
+
+.a-navbar{
+    color: white;
+    text-decoration: none;
+}
+
+
+.uln {
+    height: 100px;
+display: flex;
+justify-content: center;
+align-items: center;
+}
+
+.uln1 {
+border: 1px solid whitesmoke;
+list-style-type: none;
+padding: 10px;
+margin: 10px;
+}
+
+.png1 {
+    padding: 10px;
+    margin: 20px;
+    width: 95%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.png3 {
+    height: 80%;
+    width: 100%;
+}
+
+.png4 {
+    height: 100%;
+    width: 70%;
+}
+
+.parf1 {
+    font-size: 24px;
+    padding: 20px;
+    text-align: center
+
+}
+
+
+.tabel1 {
+    border-collapse: separate;
+    border-radius: 10px;
+    overflow: ;
+    width: 100%;
+    border-spacing: 0;
+    border: 1px solid cyan;
+    border-radius: 10px;
+    color: cyan; 
+}
+
+.th1 {
+    border-bottom: 1px solid cyan;
+    border-right: 1px solid cyan;
+    padding: 10px;
+}
+
+.try {
+    font-size: 70px;
+}
+
+.content-s3 {
+    text-align: center;
+    font-size: 60px;
+    color: cyan;
+}
+
+.footer-isi{
+    background-color: cyan;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+..footer-h1 {
+font-size: 40px;
+}
+
+.footer-h2 {
+font-size: 40px;
+text-align: center;
+}
